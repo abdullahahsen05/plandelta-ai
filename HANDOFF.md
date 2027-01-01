@@ -1,18 +1,16 @@
 # PlanDelta AI — Agent Handoff
 
 This is the entry point for a new engineer or coding agent taking over PlanDelta AI. It is a
-navigation and safety document, not a replacement for `AGENTS.md` or the versioned product plans.
+navigation and safety document, not a replacement for the versioned product plans.
 
 ## Read first
 
 Read these files in order before changing code:
 
-1. `AGENTS.md`
-2. `START_AGENTIC_V0_2.md`
-3. `README.md`, `PLAN.md`, `PHASES.md`, and the existing `docs/`
-4. `PLAN_AGENTIC_V0_2.md` and `PHASES_AGENTIC_V0_2.md`
-5. every `docs/*_V0_2.md` file
-6. this handoff package:
+1. `README.md`, `PLAN.md`, `PHASES.md`, and the existing `docs/`
+2. `PLAN_AGENTIC_V0_2.md` and `PHASES_AGENTIC_V0_2.md`
+3. every `docs/*_V0_2.md` file
+4. this handoff package:
    - [`docs/HANDOFF/CURRENT_STATE.md`](docs/HANDOFF/CURRENT_STATE.md)
    - [`docs/HANDOFF/SYSTEM_MAP.md`](docs/HANDOFF/SYSTEM_MAP.md)
    - [`docs/HANDOFF/OPERATIONS_AND_RELEASE.md`](docs/HANDOFF/OPERATIONS_AND_RELEASE.md)
