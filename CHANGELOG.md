@@ -6,6 +6,25 @@ release.
 
 ## [Unreleased]
 
+### Added
+
+- Isolated guest sessions open the workspace without sign-in.
+- Fullscreen drawing inspection and a clickable drawing viewer.
+- Analysis cancellation in the API and web workspace.
+- Project evidence surfaced across the comparison workflows.
+
+### Fixed
+
+- Drawing revisions upload concurrently.
+- Detailed drawing analysis is bounded in the vision service.
+- Generated guest passwords stay within the auth provider's length limit.
+- Recording-device access is allowed for same-origin pages in the web app.
+
+### Documentation
+
+- Complete agent handoff package and the v0.2 evidence-workflow verification record.
+- README presentation updated for v0.2.
+
 ## [0.2.0] - 2026-07-19
 
 ### Added
