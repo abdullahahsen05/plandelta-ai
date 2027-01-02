@@ -22,8 +22,8 @@ VISION_ROOT = REPOSITORY_ROOT / "apps" / "vision"
 if str(VISION_ROOT) not in sys.path:
     sys.path.insert(0, str(VISION_ROOT))
 
-from plandelta_vision.classify import Category, classify_region  # noqa: E402
-from plandelta_vision.differ import PixelRegion  # noqa: E402
+from plandelta_vision.classify import Category, classify_region
+from plandelta_vision.differ import PixelRegion
 
 SPEC_PATH = REPOSITORY_ROOT / "samples" / "classifier" / "spec.json"
 MANIFEST_PATH = REPOSITORY_ROOT / "samples" / "classifier" / "manifest.jsonl"
